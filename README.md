@@ -27,9 +27,6 @@ This repository contains a collection of creative experiments and projects built
 2. Install the required dependencies.
 3. Run the Python file.
 
-```bash
-python main.py
-```
 
 *Note: Some projects may have different entry-point filenames or dependencies.*
 
