@@ -1,0 +1,14 @@
+C:\Users\M\.gemini\antigravity\scratch\MatrixSpiderWallpaper\obj\Release\net8.0-windows\MatrixSpiderWallpaper.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\M\.gemini\antigravity\scratch\MatrixSpiderWallpaper\obj\Release\net8.0-windows\MatrixSpiderWallpaper.AssemblyInfoInputs.cache
+C:\Users\M\.gemini\antigravity\scratch\MatrixSpiderWallpaper\obj\Release\net8.0-windows\MatrixSpiderWallpaper.AssemblyInfo.cs
+C:\Users\M\.gemini\antigravity\scratch\MatrixSpiderWallpaper\obj\Release\net8.0-windows\MatrixSpiderWallpaper.csproj.CoreCompileInputs.cache
+C:\Users\M\.gemini\antigravity\scratch\MatrixSpiderWallpaper\bin\Release\net8.0-windows\MatrixSpiderWallpaper.exe
+C:\Users\M\.gemini\antigravity\scratch\MatrixSpiderWallpaper\bin\Release\net8.0-windows\MatrixSpiderWallpaper.deps.json
+C:\Users\M\.gemini\antigravity\scratch\MatrixSpiderWallpaper\bin\Release\net8.0-windows\MatrixSpiderWallpaper.runtimeconfig.json
+C:\Users\M\.gemini\antigravity\scratch\MatrixSpiderWallpaper\bin\Release\net8.0-windows\MatrixSpiderWallpaper.dll
+C:\Users\M\.gemini\antigravity\scratch\MatrixSpiderWallpaper\bin\Release\net8.0-windows\MatrixSpiderWallpaper.pdb
+C:\Users\M\.gemini\antigravity\scratch\MatrixSpiderWallpaper\obj\Release\net8.0-windows\MatrixSpiderWallpaper.dll
+C:\Users\M\.gemini\antigravity\scratch\MatrixSpiderWallpaper\obj\Release\net8.0-windows\refint\MatrixSpiderWallpaper.dll
+C:\Users\M\.gemini\antigravity\scratch\MatrixSpiderWallpaper\obj\Release\net8.0-windows\MatrixSpiderWallpaper.pdb
+C:\Users\M\.gemini\antigravity\scratch\MatrixSpiderWallpaper\obj\Release\net8.0-windows\MatrixSpiderWallpaper.genruntimeconfig.cache
+C:\Users\M\.gemini\antigravity\scratch\MatrixSpiderWallpaper\obj\Release\net8.0-windows\ref\MatrixSpiderWallpaper.dll
